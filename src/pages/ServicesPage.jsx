@@ -11,6 +11,7 @@ import {
   CheckCircle2,
   ArrowRight,
 } from 'lucide-react'
+import SafeImage from '../components/SafeImage'
 
 const SERVICES = [
   {
@@ -107,7 +108,7 @@ function ServiceDetailCard({ service }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-md">
       <div className="relative overflow-hidden">
-        <img
+        <SafeImage
           src={service.image}
           alt={service.alt}
           className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -169,13 +170,13 @@ function ServicesPage() {
     <div className="bg-background">
       <section className="bg-primary-dark py-14 text-white sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <span className="inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold tracking-wide text-light">
+          <span className="inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold tracking-wide text-white">
             Medical Services
           </span>
           <h1 className="mt-4 max-w-3xl font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
             Specialized Clinical Care &amp; Diagnostics
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-light/90 sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
             Explore our multi-speciality departments, outpatient clinics, and
             round-the-clock diagnostic and emergency services at Aryogya Seva Hospital.
           </p>

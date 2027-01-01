@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Stethoscope, UserRoundCheck, Building2, FileText } from 'lucide-react'
+import SafeImage from './SafeImage'
 
 const PREVIEW_CARDS = [
   {
@@ -69,7 +70,7 @@ function HomePreviews() {
                 className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-md"
               >
                 <div className="relative overflow-hidden">
-                  <img
+                  <SafeImage
                     src={card.image}
                     alt={card.alt}
                     className="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"

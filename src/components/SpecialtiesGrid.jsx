@@ -8,6 +8,7 @@ import {
   Microscope,
   ArrowRight,
 } from 'lucide-react'
+import SafeImage from './SafeImage'
 
 const SPECIALTIES = [
   {
@@ -70,7 +71,7 @@ function SpecialtyCard({ icon: Icon, title, description, image, alt }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-md">
       <div className="relative overflow-hidden">
-        <img
+        <SafeImage
           src={image}
           alt={alt}
           className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105"

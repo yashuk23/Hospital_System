@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, GraduationCap, Clock, CalendarCheck } from 'lucide-react'
 import { DOCTORS } from '../data/doctorsData'
+import SafeImage from './SafeImage'
 
 function FeaturedDoctors() {
   const featured = DOCTORS.slice(0, 3)
@@ -38,7 +39,7 @@ function FeaturedDoctors() {
               className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-md"
             >
               <div className="relative overflow-hidden bg-background">
-                <img
+                <SafeImage
                   src={doctor.image}
                   alt={`${doctor.name} — ${doctor.specialization} Specialist`}
                   className="aspect-[4/3] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
@@ -65,7 +66,7 @@ function FeaturedDoctors() {
 
                 <div className="mt-6 border-t border-border pt-4">
                   <Link
-                    to="/contact"
+                    to={`/contact?department=${encodeURIComponent(doctor.specialization)}`}
                     className="flex w-full items-center justify-center gap-2 rounded-xl bg-light px-4 py-2.5 text-sm font-semibold text-primary-dark transition-colors duration-200 hover:bg-primary hover:text-white"
                   >
                     <CalendarCheck className="h-4 w-4" />

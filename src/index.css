@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-primary: #52796F;
   --color-primary-dark: #3F6259;
@@ -13,7 +15,20 @@
   --color-border: #CFE0D6;
 
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-  --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root.dark {
+  --color-primary: #63A091;
+  --color-primary-dark: #2C4A42;
+  --color-secondary: #D4E6DF;
+  --color-light: #1C2B27;
+  --color-tint: #1C2B27;
+  --color-background: #0F1715;
+  --color-surface: #16221F;
+  --color-heading: #EDF4F1;
+  --color-body: #AEC2BB;
+  --color-border: #283C36;
 }
 
 @layer base {
@@ -22,6 +37,12 @@
     background-color: var(--color-background);
     color: var(--color-body);
     font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
   h1,
@@ -33,4 +54,13 @@
     color: var(--color-heading);
     font-family: var(--font-heading);
   }
+}
+
+/* Improve contrast for primary-dark text on light/surface backgrounds in dark mode */
+.dark .text-primary-dark {
+  color: #93CFC0;
+}
+
+.dark .hover\:text-primary-dark:hover {
+  color: #B4E2D6;
 }

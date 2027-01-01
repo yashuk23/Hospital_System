@@ -9,6 +9,7 @@ import {
   Clock,
   ArrowRight,
 } from 'lucide-react'
+import SafeImage from '../components/SafeImage'
 
 const FACILITIES = [
   {
@@ -103,7 +104,7 @@ function FacilityRow({ facility, isReversed }) {
           isReversed ? 'lg:order-2' : ''
         }`}
       >
-        <img
+        <SafeImage
           src={facility.image}
           alt={facility.alt}
           className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -146,13 +147,13 @@ function FacilitiesPage() {
     <div className="bg-background">
       <section className="bg-primary-dark py-14 text-white sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <span className="inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold tracking-wide text-light">
+          <span className="inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold tracking-wide text-white">
             Hospital Infrastructure
           </span>
           <h1 className="mt-4 max-w-3xl font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
             Modern Clinical Facilities
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-light/90 sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
             At Aryogya Seva Hospital, our critical care units, diagnostic labs,
             operation theatres, and pharmacy work together seamlessly for safe
             patient care.
@@ -177,7 +178,7 @@ function FacilitiesPage() {
               <h2 className="font-heading text-2xl font-bold text-white">
                 Need Emergency Assistance or Facility Information?
               </h2>
-              <p className="mt-1.5 text-sm text-light/90 sm:text-base">
+              <p className="mt-1.5 text-sm text-white/85 sm:text-base">
                 Contact our 24/7 hospital helpdesk or review our transparent fee structure.
               </p>
             </div>
@@ -190,7 +191,7 @@ function FacilitiesPage() {
               </Link>
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-surface px-5 py-3 text-sm font-semibold text-primary-dark transition-colors hover:bg-light"
+                className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#2C4A42] transition-colors hover:bg-white/90"
               >
                 Contact Hospital
                 <ArrowRight className="h-4 w-4" />

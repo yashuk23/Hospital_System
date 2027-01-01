@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Target, Eye, CheckCircle2, ArrowRight } from 'lucide-react'
+import SafeImage from '../components/SafeImage'
 
 const CORE_VALUES = [
   'Evidence-based diagnosis and ethical treatment plans',
@@ -37,13 +38,13 @@ function AboutPage() {
     <div className="bg-background">
       <section className="bg-primary-dark py-14 text-white sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <span className="inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold tracking-wide text-light">
+          <span className="inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold tracking-wide text-white">
             About Aryogya Seva Hospital
           </span>
           <h1 className="mt-4 max-w-3xl font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
             Dedicated to Ethical &amp; Compassionate Healthcare
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-light/90 sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
             Learn about our hospital’s journey, clinical standards, and the
             modern infrastructure built to support every patient’s recovery.
           </p>
@@ -94,7 +95,7 @@ function AboutPage() {
             <div className="lg:col-span-6">
               <div className="group overflow-hidden rounded-2xl border border-border bg-surface p-2.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
                 <div className="overflow-hidden rounded-xl">
-                  <img
+                  <SafeImage
                     src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=85"
                     alt="Exterior view of modern multi-speciality hospital building"
                     className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -162,7 +163,7 @@ function AboutPage() {
                 className="group overflow-hidden rounded-2xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-md"
               >
                 <div className="overflow-hidden">
-                  <img
+                  <SafeImage
                     src={item.image}
                     alt={item.alt}
                     className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-105"
