@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #52796F;
+  --color-primary-dark: #3F6259;
+  --color-secondary: #3F6259;
+  --color-light: #DCE8E1;
+  --color-tint: #DCE8E1;
+  --color-background: #EDF3EF;
+  --color-surface: #FFFFFF;
+  --color-heading: #243832;
+  --color-body: #4A615A;
+  --color-border: #CFE0D6;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-heading);
+    font-family: var(--font-heading);
+  }
+}
